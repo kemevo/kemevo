@@ -3,7 +3,5 @@
 - 🌱 I’m currently learning linux
 - 📫 How to reach me kemevo@gmail.com
 
-<!---
-kemevo/kemevo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🖥️ I run validators on the FLOP and Post Fiat testnets and a candidate node on Redbelly mainnet: https://validators.melo-node.workers.dev
+- 🛠️ I built [PayLink](https://github.com/kemevo/qms-paylink) and [Neuron Doctor](https://github.com/kemevo/Neuron-Doctor)
